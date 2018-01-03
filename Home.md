@@ -4,7 +4,7 @@ This page explains how to use Tokenizer library.
 
 ## 1. Copy files
 
-- Copy [Hikipuro/Text](Hikipuro/Text) to your project folder.
+- Copy "Hikipuro/Text" folder to your project folder.
 
 ## 2. Create your Tokenizer class
 
